@@ -1,1 +1,44 @@
 
+MoneyWise — Spend Smart. Save Better.
+MoneyWise
+Spend Smart. Save Better.
+
+Workspace
+Overview           Transactions           My goals           Insights
+
+A little goes a long way
+Small, consistent savings can add up to something wonderful.
+
+Your money, your journey ·
+
+`<main>     <header class="topbar">       <div class="greeting">         <div class="mobile-brand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 17.5 9.5 12l3.5 3.5L20 8.5"/><path d="M15.5 8.5H20V13"/></svg>MoneyWise</div>         <small id="greeting-text">Your personal finance snapshot</small>         <h1>Good day, money mindful <span aria-hidden="true">✦</span></h1>       </div>       <div class="top-actions">         <span class="today-chip" id="today-label"></span>         <button class="primary-btn" id="add-entry-button" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg>Add entry</button>       </div>     </header>      <section id="overview" aria-labelledby="overview-title">       <div class="section-heading"><div><h2 id="overview-title">Your overview</h2><p>Here's how your money is looking.</p></div></div>       <div class="overview-grid">         <article class="metric-card"><div class="metric-label"><span class="metric-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18m5-13c0-1.7-2.2-3-5-3S7 6.3 7 8s2.2 3 5 3 5 1.3 5 3-2.2 3-5 3-5-1.3-5-3"/></svg></span>Total income</div><div class="metric-value" id="income-total">₹0</div><div class="metric-note">Money coming your way</div></article>         <article class="metric-card"><div class="metric-label"><span class="metric-icon expense"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18m5-13c0-1.7-2.2-3-5-3S7 6.3 7 8s2.2 3 5 3 5 1.3 5 3-2.2 3-5 3-5-1.3-5-3"/></svg></span>Total expenses</div><div class="metric-value" id="expense-total">₹0</div><div class="metric-note">Every rupee has a story</div></article>         <article class="metric-card"><div class="metric-label"><span class="metric-icon balance"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18m-5 5h2"/></svg></span>Current balance</div><div class="metric-value" id="balance-total">₹0</div><div class="metric-note">Income minus expenses</div></article>       </div>     </section>      <div class="dashboard-grid">       <section class="panel" id="insights" aria-labelledby="spending-title">         <div class="panel-header"><div><h2 class="panel-title" id="spending-title">Spending by category</h2><p class="panel-subtitle">See where your money goes</p></div><span class="period-label">ALL TIME</span></div>         <div class="spending-content">           <div class="donut-wrap" id="donut-wrap"><div class="donut" id="spending-donut"></div><div class="donut-center"><strong id="chart-total">₹0</strong><span>total spent</span></div></div>           <div class="legend" id="chart-legend"></div>         </div>       </section>       <section class="panel goal-panel" id="goals" aria-labelledby="goal-title">         <div class="panel-header"><div><h2 class="panel-title" id="goal-title">Savings goal</h2><p class="panel-subtitle" id="goal-name">A little closer every day</p></div><button class="goal-edit" id="edit-goal-button" type="button">Edit goal</button></div>         <div class="goal-amount" id="goal-target">₹50,000</div>         <div class="goal-caption" id="goal-caption">Your savings progress</div>         <div class="progress-track" role="progressbar" aria-label="Savings goal progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="goal-progress"><div class="progress-fill" id="goal-progress-fill"></div></div>         <div class="progress-meta"><span id="goal-saved">₹0 saved</span><strong id="goal-percent">0%</strong></div>         <div class="goal-alert" id="goal-alert"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg><span>Set a savings goal to see your daily plan.</span></div>       </section>     </div>      <section class="advice-section" aria-labelledby="advice-title">       <div class="section-heading"><div><h2 id="advice-title">A little money wisdom</h2><p>Personalized nudges based on your spending.</p></div></div>       <div class="suggestions" id="suggestion-list"></div>     </section>      <section class="history-section" id="history" aria-labelledby="history-title">       <div class="section-heading">         <div><h2 id="history-title">Recent transactions</h2><p>Keep an eye on where it all goes.</p></div>         <div class="filters" aria-label="Transaction filters">           <label class="sr-only" for="search-transactions">Search transactions</label><input class="filter-input search-input" id="search-transactions" type="search" placeholder="Search transactions…">           <label class="sr-only" for="filter-category">Filter by category</label><select class="filter-input" id="filter-category"><option value="">All categories</option></select>           <label class="sr-only" for="filter-from">From date</label><input class="filter-input" id="filter-from" type="date" aria-label="From date">           <label class="sr-only" for="filter-to">To date</label><input class="filter-input" id="filter-to" type="date" aria-label="To date">         </div>       </div>       <div class="panel history-panel">         <div class="table-wrap">           <table><thead><tr><th>Transaction</th><th>Category</th><th>Date</th><th>Type</th><th>Amount</th><th><span class="sr-only">Actions</span></th></tr></thead>             <tbody id="transaction-list"></tbody>           </table>           <div class="empty-history" id="empty-history" hidden>No transactions match your search. Try another filter or add an entry.</div>         </div>       </div>     </section>   </main>   `
+
+Add a transaction
+
+Every little detail helps you stay on track.
+
+Transaction typeExpenseIncome
+
+Category
+
+Amount (₹)
+
+Date
+
+Notes (optional)
+
+CancelSave transaction
+
+Set your savings goal
+
+Choose a target and a date to make a plan.
+
+What are you saving for?
+
+Target amount (₹)
+
+Target date
+
+CancelSave goal
+
+This code
